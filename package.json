@@ -19,7 +19,7 @@
     "@mermaid-js/mermaid-cli": "^12.2.0",
     "@raviqqe/biome-config": "^2.0.29",
     "oxfmt": "^0.80.0",
-    "puppeteer": "^25.18.1",
+    "puppeteer": "^25.19.0",
     "svgo": "^4.1.0"
   },
   "engines": {
