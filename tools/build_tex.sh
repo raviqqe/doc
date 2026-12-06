@@ -10,9 +10,9 @@ for file in $(find . -name '*.tex'); do
 
     rm -f *.aux
 
-    texlive() {
+    texlive() (
       docker run --rm --mount type=bind,src=.,dst=/workdir texlive/texlive "$@"
-    }
+    )
 
     latex="lualatex --halt-on-error --shell-escape $file"
 
