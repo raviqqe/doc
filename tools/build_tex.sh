@@ -11,7 +11,7 @@ for file in $(find . -name '*.tex'); do
     rm -f *.aux
 
     texlive() {
-      docker run --rm --mount type=bind,src=$PWD,dst=/workdir texlive/texlive "$@"
+      docker run --rm --mount type=bind,src=.,dst=/workdir texlive/texlive "$@"
     }
 
     latex="lualatex --halt-on-error --shell-escape $file"
