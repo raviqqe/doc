@@ -9,9 +9,14 @@
       "enabled": true
     }
   },
-  "markdown": {
-    "formatter": {
-      "enabled": false
+  "overrides": [
+    {
+      "includes": ["slides/pen-lang/change-log/2021-10-02.md"],
+      "markdown": {
+        "formatter": {
+          "formatEmbeds": false
+        }
+      }
     }
-  }
+  ]
 }

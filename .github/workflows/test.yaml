@@ -19,12 +19,6 @@ jobs:
       - uses: raviqqe/muffy@v0.5.10
         with:
           config: muffy.local.toml
-  markdown_format:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: $/.github/actions/setup
-      - run: pnpm oxfmt --check '**/*.md'
   tex_format:
     runs-on: ubuntu-latest
     steps:
@@ -51,7 +45,6 @@ jobs:
   test:
     needs:
       - build
-      - markdown_format
       - tex_format
       - markdown_link
       - spell_check
