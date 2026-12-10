@@ -15,7 +15,7 @@
     "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/mdx": "^8.1.6",
     "@astrojs/sitemap": "^3.7.7",
-    "@fontsource-variable/noto-sans": "^5.3.0",
+    "@fontsource-variable/noto-sans": "^5.3.1",
     "@fontsource/ubuntu": "^5.3.1",
     "astro": "^7.4.14",
     "rehype-mermaid": "^3.0.0",
