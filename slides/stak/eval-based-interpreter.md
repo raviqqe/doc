@@ -39,7 +39,7 @@ July 21, 2024
 # The `stak` command
 
 - A Stak Scheme interpreter
-- `cargo install stak`
+- `cargo install stak-run`
 
 ## Previous architecture
 
