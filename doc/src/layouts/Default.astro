@@ -26,9 +26,11 @@ const { frontmatter } = Astro.props;
   </head>
   <body>
     <Header />
-    <Article>
-      <slot />
-    </Article>
+    <main>
+      <Article>
+        <slot />
+      </Article>
+    </main>
   </body>
 </html>
 <style is:global>
