@@ -1,3 +1,4 @@
+import { unified } from "@astrojs/markdown-remark";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
 import { defineConfig } from "astro/config";
@@ -15,18 +16,20 @@ export default defineConfig({
   },
   integrations: [mdx(), sitemap()],
   markdown: {
-    rehypePlugins: [
-      [
-        rehypeMermaid,
-        {
-          dark: true,
-          strategy: "img-svg",
-        },
+    processor: unified({
+      rehypePlugins: [
+        [
+          rehypeMermaid,
+          {
+            dark: true,
+            strategy: "img-svg",
+          },
+        ],
+        rehypeSlug,
+        rehypeAutoLinkHeadings,
       ],
-      rehypeSlug,
-      rehypeAutoLinkHeadings,
-    ],
-    remarkPlugins: [remarkToc],
+      remarkPlugins: [remarkToc],
+    }),
     syntaxHighlight: {
       excludeLangs: ["mermaid"],
       type: "shiki",
