@@ -11,8 +11,8 @@ runs:
         cache: pnpm
         node-version-file: package.json
     - run: pnpm i --frozen-lockfile
-      shell: bash
+      shell: sh
     - run: sudo apt update --fix-missing
-      shell: bash
+      shell: sh
     - run: sudo apt install fonts-takao
-      shell: bash
+      shell: sh
