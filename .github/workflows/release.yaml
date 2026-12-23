@@ -27,7 +27,8 @@ jobs:
         with:
           path: doc/dist
   pages:
-    needs: release_build
+    needs:
+      - release_build
     if: github.ref == 'refs/heads/main'
     permissions:
       id-token: write
