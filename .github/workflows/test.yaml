@@ -16,7 +16,7 @@ jobs:
       - run: node --run lint
       - run: node --run preview &
         working-directory: doc
-      - uses: raviqqe/muffy@v0.5.11
+      - uses: raviqqe/muffy@v0.5.12
         with:
           config: muffy.local.toml
   tex_format:
