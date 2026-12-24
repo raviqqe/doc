@@ -16,7 +16,7 @@ jobs:
       - run: node --run lint
       - run: node --run preview &
         working-directory: doc
-      - uses: raviqqe/muffy@v0.5.12
+      - uses: raviqqe/muffy@v0.5.13
         with:
           config: muffy.local.toml
   tex_format:
@@ -33,7 +33,7 @@ jobs:
           lfs: true
       - uses: $/.github/actions/setup
       - run: node --run build:image
-      - uses: raviqqe/muffy@v0.5.12
+      - uses: raviqqe/muffy@v0.5.13
         with:
           config: muffy.markdown.toml
   spell_check:

@@ -11,12 +11,12 @@ workflows:
         - 'actions/setup-node@v7.2.0'
         - 'actions/upload-pages-artifact@v5.0.1'
         - 'pnpm/action-setup@v6.1.1'
-        - 'raviqqe/muffy@v0.5.12'
+        - 'raviqqe/muffy@v0.5.13'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
         - 'pnpm/action-setup@v6.1.1'
-        - 'raviqqe/muffy@v0.5.12'
+        - 'raviqqe/muffy@v0.5.13'
         - 'streetsidesoftware/cspell-action@v10.0.0'
 dependencies:
     'actions/cache@v6.1.0':
@@ -61,9 +61,9 @@ dependencies:
         commit: 'sha1-73e46992e05b19abd31f2f3c20e0e7370d762115'
         owner_id: 21320719
         repo_id: 262289747
-    'raviqqe/muffy@v0.5.12':
-        ref: 'v0.5.12'
-        commit: 'sha1-fd5d831655a595eeae114a9178e8f04af4bd286a'
+    'raviqqe/muffy@v0.5.13':
+        ref: 'v0.5.13'
+        commit: 'sha1-0649d3053c06874e3560ccf128732d4fc629aeff'
         owner_id: 9584358
         repo_id: 972941557
         uses:
