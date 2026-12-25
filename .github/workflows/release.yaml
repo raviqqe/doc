@@ -48,7 +48,7 @@ jobs:
         with:
           lfs: true
       - uses: $/.github/actions/setup
-      - uses: raviqqe/muffy@v0.5.13
+      - uses: raviqqe/muffy@v0.5.15
   release:
     needs:
       - release_build
