@@ -17,7 +17,7 @@
     "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/noto-sans": "^6.0.1",
     "@fontsource/ubuntu": "^6.0.0",
-    "astro": "^7.5.3",
+    "astro": "^7.5.4",
     "rehype-mermaid": "^3.0.0",
     "remark-toc": "^9.0.0"
   },
